@@ -2,23 +2,22 @@
 
 [![R](https://img.shields.io/badge/R-%E2%89%A54.0-blue.svg)](https://www.r-project.org/)
 [![LaTeX](https://img.shields.io/badge/LaTeX-XeLaTeX-green.svg)](https://www.latex-project.org/)
+[![HTML5](https://img.shields.io/badge/Web-HTML5%20Interactivo-orange.svg)](Presentacion/presentacion.html)
 [![Status](https://img.shields.io/badge/Status-Completado-brightgreen.svg)]()
 
-Repositorio del trabajo encomendado para el curso de **Modelos Lineales I** (Departamento de Estadística e Informática, Universidad Nacional Agraria La Molina - UNALM).
+Repositorio del trabajo encomendado para el curso de **Modelos Lineales I** (Departamento Académico de Estadística e Informática — UNALM).
 
-El trabajo aborda la aplicación de modelos lineales de Gauss-Markov con matrices de diseño de rango deficiente, enfocándose en la estimabilidad de parámetros, distribuciones de formas cuadráticas, intervalos de confianza y pruebas de hipótesis lineales generales.
+Aborda la aplicación teórica y computacional de modelos lineales de Gauss-Markov con matrices de diseño de rango deficiente, cubriendo estimabilidad, formas cuadráticas, intervalos de confianza y pruebas de hipótesis lineales generales.
 
 ---
 
 ## Contenido Teórico y Práctico
 
-El trabajo resuelve y sistematiza cinco situaciones de inferencia estadística:
-
-1. **Modelación Matricial y Estimabilidad:** Formulación del modelo no de rango completo ($Y = X\beta + \varepsilon$), cálculo de inversas generalizadas $(X^TX)^-$, verificación de estimabilidad ($\lambda^T H = \lambda^T$) y resolución de ecuaciones normales.
-2. **Formas Cuadráticas y ANOVA:** Obtención matricial de sumas de cuadrados ($SCReg$, $SCE$, $SCTotal$), cálculo del estimador insesgado de la varianza residual ($\hat{\sigma}^2$) y aplicación de propiedades de formas cuadráticas bajo normalidad.
-3. **Medias Ponderadas e Intervalos de Confianza:** Estimación puntual y por intervalos ($1-\alpha$) para combinaciones lineales de tratamientos ponderadas por pesos poblacionales.
-4. **Contrastes Lineales y Ortogonalidad:** Construcción de contrastes ortogonales independientes bajo la métrica definida por la matriz $(X^TX)^-$.
-5. **Pruebas de Hipótesis Lineales Generales ($H_0: \Lambda\beta = d$):** Verificación de estimabilidad de $\Lambda$, cálculo de la suma de cuadrados de la hipótesis ($SCH_0$) y contraste de hipótesis conjuntas mediante el estadístico $F$.
+1. **Modelación Matricial y Estimabilidad:** Formulación $y = X\beta + e$, cálculo de inversas generalizadas $(X^TX)^-$, verificación de estimabilidad ($\lambda^T H = \lambda^T$) y solución particular de ecuaciones normales.
+2. **Formas Cuadráticas y ANOVA:** Descomposición matricial de sumas de cuadrados ($SCReg$, $SCE$, $SCTotal$), estimación de $\hat{\sigma}^2$ y contraste global $F$.
+3. **Medias Ponderadas e Intervalos de Confianza:** Estimadores B.L.U.E., varianzas e intervalos al $(1-\alpha)$ para combinaciones lineales ponderadas.
+4. **Contrastes Lineales y Ortogonalidad:** Construcción de contrastes independientes y ortogonales bajo la métrica $(X^TX)^-$ ($\lambda_i^T G \lambda_j = 0$).
+5. **Pruebas de Hipótesis Lineales Generales ($H_0: \Lambda\beta = d$):** Verificación de estimabilidad de $\Lambda$, cálculo de $SCH_0$ y contraste $F$ con regiones críticas.
 
 ---
 
@@ -27,16 +26,27 @@ El trabajo resuelve y sistematiza cinco situaciones de inferencia estadística:
 ```text
 LinearModels_GM_Infe_applications/
 ├── Draft/
-│   └── MLI.R                 # Script en R con los prototipos de cálculos matriciales
+│   ├── draft.pdf             # Resolución manuscrita original de los ejercicios
+│   └── MLI.R                 # Script en R con los cálculos matriciales
 ├── Informe/
-│   ├── informe_final.Rmd     # Documento reproducible en R Markdown
-│   ├── informe_final.pdf     # Informe final compilado con portada y tablas
-│   ├── preamble.tex          # Configuración tipográfica y paquetes de LaTeX
+│   ├── informe_final.Rmd     # Informe reproducible en R Markdown
+│   ├── informe_final.pdf     # Informe final compilado en PDF (XeLaTeX)
+│   ├── preamble.tex          # Preámbulo y configuración tipográfica LaTeX
 │   └── logo.png              # Escudo institucional UNALM
 ├── Presentacion/
-│   └── presentacion.html     # Material de exposición complementario
+│   ├── presentacion.html     # Documento web interactivo (LaTeX, código R, gráficos F y formulario)
+│   └── logo.png              # Escudo institucional UNALM para la vista web
 └── README.md                 # Documentación del proyecto
 ```
+
+---
+
+## Recursos y Uso Rápido
+
+- **Informe PDF:** [Informe/informe_final.pdf](Informe/informe_final.pdf) (compilable con `rmarkdown::render("Informe/informe_final.Rmd")`).
+- **Presentación Web Interactiva:** Abrir [Presentacion/presentacion.html](Presentacion/presentacion.html) en el navegador (incluye desarrollo analítico, pestañas de código en R, gráficas SVG de la distribución $F$ y formulario de la unidad).
+- **Borrador y Script:** [Draft/draft.pdf](Draft/draft.pdf) y [Draft/MLI.R](Draft/MLI.R).
+
 ---
 
 ## Información Académica y Autores
@@ -50,4 +60,4 @@ LinearModels_GM_Infe_applications/
   - Luis Cortegana Quispe (20230388)
   - Miguel Encinas Alvarez (20230391)
   - Fiorella Fuente Bueno (20230395)
-  - Vasquez Velasquez, Flavia M. (20230417) 
+  - Flavia M. Vasquez Velasquez (20230417)
